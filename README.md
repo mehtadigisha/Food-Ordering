@@ -6,7 +6,7 @@
 
 A modern, minimalist **food ordering web app** built with React. Users can browse products, filter them, add items to the cart, check out, and view the **calories** of each food item.
 
-🔗 **Live demo:** [Food Ordering](https://ordertakeout.netlify.app/)]
+🔗 **Live demo:** [Food Ordering](https://ordertakeout.netlify.app/)
 
 ## ✨ Features
 
@@ -53,7 +53,6 @@ The app opens at http://localhost:3000.
 - [ ] Connect to a backend API (Node/Express or Django REST)
 - [ ] Persist cart and users in a database
 - [ ] Payment integration
-- [ ] Deploy to Vercel or Netlify
 
 ## 🔗 Related Project
 
